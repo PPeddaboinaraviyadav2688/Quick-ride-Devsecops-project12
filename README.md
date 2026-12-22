@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuickRide — Bike Taxi Booking Application
 
 QuickRide is a Rapido-style bike taxi booking platform built with **React + TypeScript + Vite** on the frontend, **Python + Django + Django REST Framework** on the backend, **PostgreSQL** as the primary relational database, and **OpenStreetMap + Leaflet** for interactive mapping and simulated live ride tracking.
@@ -177,3 +178,7 @@ npm run build
 ## API Documentation
 
 Full endpoint documentation with request/response payloads is available in [docs/API.md](docs/API.md).
+=======
+# Quick-ride-Devsecops-project12
+QuickRide is a Rapido-like ride-booking application built using React, Django, and PostgreSQL. This project implements end-to-end DevSecOps using Docker, Jenkins, SonarQube, Trivy, AWS, Kubernetes, Prometheus, and Grafana to automate CI/CD, security scanning, cloud deployment, and monitoring.
+>>>>>>> a7af8ece89fccb3f01e7508f8b2e76e12d384158
