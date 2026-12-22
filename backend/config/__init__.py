@@ -1,0 +1,1 @@
+"""QuickRide Django config package."""

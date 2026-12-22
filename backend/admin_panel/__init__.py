@@ -1,0 +1,1 @@
+"""QuickRide Admin Management application."""

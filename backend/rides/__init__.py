@@ -1,0 +1,1 @@
+"""QuickRide Rides application."""

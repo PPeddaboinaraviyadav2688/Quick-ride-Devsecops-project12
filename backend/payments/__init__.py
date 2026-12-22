@@ -1,0 +1,1 @@
+"""QuickRide Simulated Payments application."""
